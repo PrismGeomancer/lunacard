@@ -4160,9 +4160,9 @@
         <a href="#hero" class="brand" aria-label="LUNA, back to top"><img class="brand-mark" src="assets/luna-mark.svg" alt="" width="46" height="30">LUNA</a>
         <div class="nav-links">
           <a href="#sectionPin">How it pays</a>
+          <a href="#cta">Your card</a>
           <a href="#control">The vault</a>
           <a href="#faq">FAQ</a>
-          <a href="#cta">Your card</a>
           <a href="https://x.com/LUNA_CARD_" target="_blank" rel="noopener">Twitter</a>
         </div>
         <a href="#" class="nav-cta" data-cfg="buy" target="_blank" rel="noopener">Buy $LUNA</a>
@@ -4171,10 +4171,10 @@
           aria-label="Open menu"><svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14M5 16h14"/></svg><svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
         <div class="nav-menu" id="navMenu" hidden>
           <a href="#sectionPin">How it pays</a>
+          <a href="#cta">Your card</a>
           <a href="#control">The vault</a>
           <a href="#faq">FAQ</a>
           <a href="#how-to-buy">How to buy</a>
-          <a href="#cta">Your card</a>
           <a href="https://x.com/LUNA_CARD_" target="_blank" rel="noopener">Twitter</a>
         </div>
       </nav>
@@ -4407,242 +4407,13 @@
         <p>Once a token is in your wallet, you decide whether to hold it, send it or swap it.</p></div>
     </section>
 
-    <!-- CONTROL -->
-    <section class="sec control" id="control" data-section="control">
-      <div class="control-head">
-        <div>
-          <div class="sec-label"><b>02</b> — The vault</div>
-          <h2 class="headline grad g-indigo">Real assets,<br>hourly.</h2>
-        </div>
-        <p class="sec-lede">Most fee-share coins pay you in SOL, or in the coin itself, and make you come back to claim
-          it. LUNA pays in assets that don't move with memecoins, and it comes to you.</p>
-      </div>
-
-      <ul class="rules" id="rules" aria-label="Drop rules"></ul>
-
-      <div class="bento">
-        <article class="tile t-ledger" data-reveal>
-          <div class="tile-in">
-            <div class="tile-head"><span>One drop</span><span class="sample" id="ledTag">Example round</span></div>
-            <h3 id="ledTitle">One hour, split across every bag.</h3>
-            <p id="ledText">On the hour the pot is swapped and split by bag size. This is how a round reads, wallet by wallet.
-              The rows below are an illustration, not real holders.</p>
-            <div class="tile-viz">
-              <div class="ledger">
-                <div class="ledger-row ledger-headrow" id="ledHead"><span class="t">Bag</span><span>Wallet</span><span
-                    class="amt">Drop</span><span>Status</span></div>
-                <div class="ledger-body" id="ledgerBody"></div>
-                <div class="ledger-beam" aria-hidden="true"></div>
-              </div>
-              <div class="ledger-foot" id="ledFoot"><span>This round</span><span><b id="ledScan">0</b> wallets</span><span><b
-                    id="ledOk">0</b> dropped</span><span class="fl"><b id="ledFlag">0</b> claims needed</span></div>
-              <div class="totals" id="totals" hidden></div>
-            </div>
-          </div>
-        </article>
-
-        <article class="tile t-guard" data-reveal>
-          <div class="tile-in">
-            <div class="tile-head"><span>The mix</span><span>Try it</span></div>
-            <h3>Gold, silver, dollars, euros.</h3>
-            <p>Every drop is paid in the launch mix. Flip the switches to see how much of a drop sits in metal and how
-              much in cash.</p>
-            <div class="tile-viz">
-              <ul class="guards" id="guards"></ul>
-              <div class="autonomy"><span>Metal</span>
-                <div class="meter"><i id="autoMeter"></i></div><em id="autoLabel">Balanced</em>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="tile t-connect" data-reveal>
-          <div class="tile-in">
-            <div class="tile-head"><span>On Solana</span><span>Swapped via Jupiter</span></div>
-            <h3>Real-world assets, in your wallet.</h3>
-            <p>Every payout asset is an SPL token on Solana, so it sits in the same wallet as your $LUNA.</p>
-            <div class="tile-viz">
-              <div class="orbit" id="orbit" aria-hidden="true">
-                <svg class="orbit-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
-                  <defs>
-                    <linearGradient id="orbitGrad" x1="0" y1="0" x2="1" y2="0">
-                      <stop offset="0" stop-color="#9fb3c8" stop-opacity="0.9" />
-                      <stop offset="0.5" stop-color="#f0d89a" stop-opacity="0.35" />
-                      <stop offset="1" stop-color="#ddb45c" stop-opacity="0.9" />
-                    </linearGradient>
-                  </defs>
-                  <ellipse cx="50" cy="50" rx="40" ry="34" fill="none" stroke="url(#orbitGrad)" stroke-width="1.3"
-                    vector-effect="non-scaling-stroke" />
-                  <ellipse cx="50" cy="50" rx="28" ry="22" fill="none" stroke="rgba(240,216,154,0.22)" stroke-width="1"
-                    stroke-dasharray="2 5" vector-effect="non-scaling-stroke" />
-                </svg>
-                <div class="orbit-core">LUNA</div>
-                <span class="node">Gold</span><span class="node">Silver</span><span class="node">USDC</span>
-                <span class="node">EURC</span><span class="node">Jupiter</span><span
-                  class="node">Solana</span><span class="node">Your wallet</span>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="tile t-audit" data-reveal>
-          <div class="tile-in">
-            <div class="tile-head"><span>The fee</span><span class="live"><i></i>One job</span></div>
-            <h3>Where every fee goes.</h3>
-            <p>The creator fee does one thing: it becomes the next drop.</p>
-            <div class="tile-viz">
-              <ul class="split-list" id="splitList"></ul>
-            </div>
-          </div>
-        </article>
-
-        <article class="tile t-close" data-reveal>
-          <div class="tile-in">
-            <div class="tile-head"><span>Waiting to get paid</span><span>Hours</span></div>
-            <b class="close-big headline grad g-ember">0 claims</b>
-            <p>Weekly claim coins make you wait, come back and pay gas. LUNA sends it every hour.</p>
-            <div class="tile-viz bars">
-              <div class="bar"><span>Weekly claim</span><i style="--w: 100%"></i><em>168 h</em></div>
-              <div class="bar now"><span>LUNA</span><i style="--w: 4%"></i><em>1 h</em></div>
-            </div>
-          </div>
-        </article>
-
-        <article class="tile t-approve" data-reveal>
-          <div class="tile-in">
-            <div class="tile-head"><span>Next drop</span><span class="live"><i></i>On the hour</span></div>
-            <h3>The next drop goes out in</h3>
-            <b class="countdown" id="countdown">--:--</b>
-            <div class="tile-viz">
-              <div class="approval">
-                <div class="ap-head"><span class="ap-avatar">L</span>
-                  <div><b>LUNA</b><span id="apWhen">drop incoming</span></div>
-                </div>
-                <p class="ap-msg" id="apMsg">Hold $LUNA in any Solana wallet before the hour turns and your share comes
-                  to you. You don't press anything.</p>
-                <div class="ap-actions" id="apActions"><a class="ap-btn ok" href="#cta"
-                    style="display:grid;place-items:center;text-decoration:none">Connect wallet</a><a class="ap-btn hold"
-                    href="#" data-cfg="buy" target="_blank" rel="noopener"
-                    style="display:grid;place-items:center;text-decoration:none">Buy $LUNA</a></div>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="sec faq" id="faq" data-section="faq">
-      <div class="faq-grid">
-        <div class="faq-head">
-          <div class="sec-label"><b>03</b> — FAQ</div>
-          <h2 class="headline grad g-lilac">Questions,<br>answered.</h2>
-          <p class="sec-lede">What people ask before they hold a coin that pays in metal.</p>
-          <div class="tile faq-contact" data-reveal>
-            <div class="tile-in">
-              <div class="tile-head"><span>Contract</span><span class="live"><i></i>Solana</span></div>
-              <p>Only trust the contract posted here and on the official X. Anything else is not LUNA.</p>
-              <dl class="safety-list" id="safetyList" aria-label="Token safety"></dl>
-              <button type="button" class="copy-ca" data-copy-ca>Contract at launch</button>
-              <p style="margin:16px 0 0"></p>
-              <a href="#" class="link-arrow" data-cfg="x" target="_blank" rel="noopener">Official X <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14M13 6l6 6-6 6" />
-                </svg></a>
-            </div>
-          </div>
-        </div>
-        <div class="faq-list" data-reveal>
-          <details class="faq-item" open>
-            <summary><span class="q-num">01</span><span class="q">What is LUNA?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>A Solana coin that pays its holders. Every trade of $LUNA pays the coin's creator fee into one pot. Every hour that pot is swapped into gold, silver, dollars and euros and split across every wallet holding $LUNA, by the size of its bag.</p>
-            </div>
-          </details>
-          <details class="faq-item" id="how-to-buy">
-            <summary><span class="q-num">02</span><span class="q">How do I buy $LUNA?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>Three steps, a few minutes. Only ever buy through the link on this page or the official X.</p>
-              <ol class="faq-x">
-                <li>Install a Solana wallet: Phantom, Solflare or Backpack.</li>
-                <li>Get some SOL into it, from an exchange or with the wallet's own buy button.</li>
-                <li>Open the Buy link on this page, check the contract matches the one posted here, and swap SOL for $LUNA.</li>
-              </ol>
-            </div>
-          </details>
-          <details class="faq-item">
-            <summary><span class="q-num">03</span><span class="q">Where does the money come from?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>Only from trading. The pot is the creator fee from buys and sells of $LUNA, nothing else. Busy hours make bigger drops, quiet hours make small ones, and an hour with no trades has nothing to send.</p>
-            </div>
-          </details>
-          <details class="faq-item">
-            <summary><span class="q-num">04</span><span class="q">What exactly am I paid in?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>SPL tokens on Solana that track real assets: tokenized gold, tokenized silver, USDC for dollars and EURC for euros. Each is issued by its own company and backed by that issuer's reserves, so each carries its issuer's risk. These are the token addresses; any drop token that doesn't match one of them is not from LUNA.</p>
-              <ul class="faq-x mint-list" id="mintList"></ul>
-            </div>
-          </details>
-          <details class="faq-item">
-            <summary><span class="q-num">05</span><span class="q">Who sends the drops, and can I check them?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>The pot collects in one public payout wallet. Each hour that wallet swaps it through Jupiter and sends the drops. Every step is a public Solana transaction, so you don't have to take this page's word for it: open the payout wallet on Solscan and you can see the fees come in, the swap, and every transfer out. <span id="payoutNote">The payout wallet address is published at launch.</span></p>
-            </div>
-          </details>
-          <details class="faq-item">
-            <summary><span class="q-num">06</span><span class="q">Do I have to claim anything?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>No. The assets are sent to the wallet that holds the $LUNA. There is no claim button, no staking and no lock. If you sell your bag, the next drop simply skips you.</p>
-            </div>
-          </details>
-          <details class="faq-item">
-            <summary><span class="q-num">07</span><span class="q">No KYC, really?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>Holding $LUNA and receiving drops needs nothing but a Solana wallet. No account, no email, no ID. Where you buy SOL to begin with is a different matter, and some exchanges do ask for ID.</p>
-            </div>
-          </details>
-          <details class="faq-item">
-            <summary><span class="q-num">08</span><span class="q">What is the LUNA card?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>Your wallet, shown as a card. Connect your wallet at the bottom of this page (or paste any address) and it reads, live from the chain, how much $LUNA, gold, silver, USDC and EURC it holds. Flip the card to see recent drops sent to it. Connecting only shares your address: nothing is signed and nothing can move. It is not a bank card or a debit card.</p>
-            </div>
-          </details>
-          <details class="faq-item">
-            <summary><span class="q-num">09</span><span class="q">Is there a minimum bag?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>Wallets need a small minimum to be included, so the drop isn't spent sending dust to thousands of empty wallets. The exact number is published with the contract.</p>
-            </div>
-          </details>
-          <details class="faq-item">
-            <summary><span class="q-num">10</span><span class="q">Is this a hedge? Will I make money?</span><span
-                class="q-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a">
-              <p>No promises. Drops depend on trading volume, and $LUNA itself can fall to zero like any meme coin. What LUNA changes is what you are paid in: assets that don't trade like memecoins. This is not financial advice.</p>
-            </div>
-          </details>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- SUPER FOOTER: call to action + footer -->
-  <footer class="super-footer" id="cta" data-section="cta">
+    <section class="super-footer" id="cta" data-section="cta" aria-label="Your card" style="padding-bottom:clamp(64px,10vh,110px)">
     <div class="sf-stage" data-reveal>
       <span class="hud tl"></span><span class="hud tr"></span><span class="hud bl"></span><span class="hud br"></span>
 
       <div class="sf-pitch">
         <div class="cta-top">
-          <span class="sec-label"><b>04</b> — Your card</span>
+          <span class="sec-label"><b>02</b> — Your card</span>
           <span class="chip-status" id="ctaStatus" hidden><i></i><em></em></span>
         </div>
         <h2 class="headline grad g-lilac">Your wallet is your <em class="grad g-ember">LUNA card.</em></h2>
@@ -4766,7 +4537,239 @@
         </div>
       </div>
     </div>
+    </section>
 
+
+    <!-- CONTROL -->
+    <section class="sec control" id="control" data-section="control">
+      <div class="control-head">
+        <div>
+          <div class="sec-label"><b>03</b> — The vault</div>
+          <h2 class="headline grad g-indigo">Real assets,<br>hourly.</h2>
+        </div>
+        <p class="sec-lede">Most fee-share coins pay you in SOL, or in the coin itself, and make you come back to claim
+          it. LUNA pays in assets that don't move with memecoins, and it comes to you.</p>
+      </div>
+
+      <ul class="rules" id="rules" aria-label="Drop rules"></ul>
+
+      <div class="bento">
+        <article class="tile t-ledger" data-reveal>
+          <div class="tile-in">
+            <div class="tile-head"><span>One drop</span><span class="sample" id="ledTag">Example round</span></div>
+            <h3 id="ledTitle">One hour, split across every bag.</h3>
+            <p id="ledText">On the hour the pot is swapped and split by bag size. This is how a round reads, wallet by wallet.
+              The rows below are an illustration, not real holders.</p>
+            <div class="tile-viz">
+              <div class="ledger">
+                <div class="ledger-row ledger-headrow" id="ledHead"><span class="t">Bag</span><span>Wallet</span><span
+                    class="amt">Drop</span><span>Status</span></div>
+                <div class="ledger-body" id="ledgerBody"></div>
+                <div class="ledger-beam" aria-hidden="true"></div>
+              </div>
+              <div class="ledger-foot" id="ledFoot"><span>This round</span><span><b id="ledScan">0</b> wallets</span><span><b
+                    id="ledOk">0</b> dropped</span><span class="fl"><b id="ledFlag">0</b> claims needed</span></div>
+              <div class="totals" id="totals" hidden></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile t-guard" data-reveal>
+          <div class="tile-in">
+            <div class="tile-head"><span>The mix</span><span>Try it</span></div>
+            <h3>Gold, silver, dollars, euros.</h3>
+            <p>Every drop is paid in the launch mix. Flip the switches to see how much of a drop sits in metal and how
+              much in cash.</p>
+            <div class="tile-viz">
+              <ul class="guards" id="guards"></ul>
+              <div class="autonomy"><span>Metal</span>
+                <div class="meter"><i id="autoMeter"></i></div><em id="autoLabel">Balanced</em>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile t-connect" data-reveal>
+          <div class="tile-in">
+            <div class="tile-head"><span>On Solana</span><span>Swapped via Jupiter</span></div>
+            <h3>Real-world assets, in your wallet.</h3>
+            <p>Every payout asset is an SPL token on Solana, so it sits in the same wallet as your $LUNA.</p>
+            <div class="tile-viz">
+              <div class="orbit" id="orbit" aria-hidden="true">
+                <svg class="orbit-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="orbitGrad" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#9fb3c8" stop-opacity="0.9" />
+                      <stop offset="0.5" stop-color="#f0d89a" stop-opacity="0.35" />
+                      <stop offset="1" stop-color="#ddb45c" stop-opacity="0.9" />
+                    </linearGradient>
+                  </defs>
+                  <ellipse cx="50" cy="50" rx="40" ry="34" fill="none" stroke="url(#orbitGrad)" stroke-width="1.3"
+                    vector-effect="non-scaling-stroke" />
+                  <ellipse cx="50" cy="50" rx="28" ry="22" fill="none" stroke="rgba(240,216,154,0.22)" stroke-width="1"
+                    stroke-dasharray="2 5" vector-effect="non-scaling-stroke" />
+                </svg>
+                <div class="orbit-core">LUNA</div>
+                <span class="node">Gold</span><span class="node">Silver</span><span class="node">USDC</span>
+                <span class="node">EURC</span><span class="node">Jupiter</span><span
+                  class="node">Solana</span><span class="node">Your wallet</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile t-audit" data-reveal>
+          <div class="tile-in">
+            <div class="tile-head"><span>The fee</span><span class="live"><i></i>One job</span></div>
+            <h3>Where every fee goes.</h3>
+            <p>The creator fee does one thing: it becomes the next drop.</p>
+            <div class="tile-viz">
+              <ul class="split-list" id="splitList"></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile t-close" data-reveal>
+          <div class="tile-in">
+            <div class="tile-head"><span>Waiting to get paid</span><span>Hours</span></div>
+            <b class="close-big headline grad g-ember">0 claims</b>
+            <p>Weekly claim coins make you wait, come back and pay gas. LUNA sends it every hour.</p>
+            <div class="tile-viz bars">
+              <div class="bar"><span>Weekly claim</span><i style="--w: 100%"></i><em>168 h</em></div>
+              <div class="bar now"><span>LUNA</span><i style="--w: 4%"></i><em>1 h</em></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile t-approve" data-reveal>
+          <div class="tile-in">
+            <div class="tile-head"><span>Next drop</span><span class="live"><i></i>On the hour</span></div>
+            <h3>The next drop goes out in</h3>
+            <b class="countdown" id="countdown">--:--</b>
+            <div class="tile-viz">
+              <div class="approval">
+                <div class="ap-head"><span class="ap-avatar">L</span>
+                  <div><b>LUNA</b><span id="apWhen">drop incoming</span></div>
+                </div>
+                <p class="ap-msg" id="apMsg">Hold $LUNA in any Solana wallet before the hour turns and your share comes
+                  to you. You don't press anything.</p>
+                <div class="ap-actions" id="apActions"><a class="ap-btn ok" href="#cta"
+                    style="display:grid;place-items:center;text-decoration:none">Connect wallet</a><a class="ap-btn hold"
+                    href="#" data-cfg="buy" target="_blank" rel="noopener"
+                    style="display:grid;place-items:center;text-decoration:none">Buy $LUNA</a></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="sec faq" id="faq" data-section="faq">
+      <div class="faq-grid">
+        <div class="faq-head">
+          <div class="sec-label"><b>04</b> — FAQ</div>
+          <h2 class="headline grad g-lilac">Questions,<br>answered.</h2>
+          <p class="sec-lede">What people ask before they hold a coin that pays in metal.</p>
+          <div class="tile faq-contact" data-reveal>
+            <div class="tile-in">
+              <div class="tile-head"><span>Contract</span><span class="live"><i></i>Solana</span></div>
+              <p>Only trust the contract posted here and on the official X. Anything else is not LUNA.</p>
+              <dl class="safety-list" id="safetyList" aria-label="Token safety"></dl>
+              <button type="button" class="copy-ca" data-copy-ca>Contract at launch</button>
+              <p style="margin:16px 0 0"></p>
+              <a href="#" class="link-arrow" data-cfg="x" target="_blank" rel="noopener">Official X <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="faq-list" data-reveal>
+          <details class="faq-item" open>
+            <summary><span class="q-num">01</span><span class="q">What is LUNA?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>A Solana coin that pays its holders. Every trade of $LUNA pays the coin's creator fee into one pot. Every hour that pot is swapped into gold, silver, dollars and euros and split across every wallet holding $LUNA, by the size of its bag.</p>
+            </div>
+          </details>
+          <details class="faq-item" id="how-to-buy">
+            <summary><span class="q-num">02</span><span class="q">How do I buy $LUNA?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Three steps, a few minutes. Only ever buy through the link on this page or the official X.</p>
+              <ol class="faq-x">
+                <li>Install a Solana wallet: Phantom, Solflare or Backpack.</li>
+                <li>Get some SOL into it, from an exchange or with the wallet's own buy button.</li>
+                <li>Open the Buy link on this page, check the contract matches the one posted here, and swap SOL for $LUNA.</li>
+              </ol>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-num">03</span><span class="q">Where does the money come from?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Only from trading. The pot is the creator fee from buys and sells of $LUNA, nothing else. Busy hours make bigger drops, quiet hours make small ones, and an hour with no trades has nothing to send.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-num">04</span><span class="q">What exactly am I paid in?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>SPL tokens on Solana that track real assets: tokenized gold, tokenized silver, USDC for dollars and EURC for euros. Each is issued by its own company and backed by that issuer's reserves, so each carries its issuer's risk. These are the token addresses; any drop token that doesn't match one of them is not from LUNA.</p>
+              <ul class="faq-x mint-list" id="mintList"></ul>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-num">05</span><span class="q">Who sends the drops, and can I check them?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>The pot collects in one public payout wallet. Each hour that wallet swaps it through Jupiter and sends the drops. Every step is a public Solana transaction, so you don't have to take this page's word for it: open the payout wallet on Solscan and you can see the fees come in, the swap, and every transfer out. <span id="payoutNote">The payout wallet address is published at launch.</span></p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-num">06</span><span class="q">Do I have to claim anything?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>No. The assets are sent to the wallet that holds the $LUNA. There is no claim button, no staking and no lock. If you sell your bag, the next drop simply skips you.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-num">07</span><span class="q">No KYC, really?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Holding $LUNA and receiving drops needs nothing but a Solana wallet. No account, no email, no ID. Where you buy SOL to begin with is a different matter, and some exchanges do ask for ID.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-num">08</span><span class="q">What is the LUNA card?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Your wallet, shown as a card. Connect your wallet at the bottom of this page (or paste any address) and it reads, live from the chain, how much $LUNA, gold, silver, USDC and EURC it holds. Flip the card to see recent drops sent to it. Connecting only shares your address: nothing is signed and nothing can move. It is not a bank card or a debit card.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-num">09</span><span class="q">Is there a minimum bag?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Wallets need a small minimum to be included, so the drop isn't spent sending dust to thousands of empty wallets. The exact number is published with the contract.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-num">10</span><span class="q">Is this a hedge? Will I make money?</span><span
+                class="q-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>No promises. Drops depend on trading volume, and $LUNA itself can fall to zero like any meme coin. What LUNA changes is what you are paid in: assets that don't trade like memecoins. This is not financial advice.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SUPER FOOTER: call to action + footer -->
+  <footer class="super-footer" id="foot" style="padding-top:0">
     <div class="sf-main">
       <div class="sf-brand">
         <a href="#hero" class="brand" aria-label="LUNA, back to top"><img class="brand-mark" src="assets/luna-mark.svg" alt="" width="46" height="30">LUNA</a>
