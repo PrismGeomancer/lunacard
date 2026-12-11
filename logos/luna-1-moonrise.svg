@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>LUNA: moonrise card</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a6111"/><stop offset=".42" stop-color="#d9a93c"/><stop offset=".62" stop-color="#ffe9a8"/><stop offset="1" stop-color="#a6741a"/>
+    </linearGradient>
+    <radialGradient id="moon" cx=".34" cy=".26" r=".85">
+      <stop offset="0" stop-color="#fffdf6"/><stop offset=".55" stop-color="#e9e2cf"/><stop offset="1" stop-color="#9d9582"/>
+    </radialGradient>
+    <clipPath id="sky"><path d="M0 0H512V270H0Z"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0b0f1c"/>
+  <g clip-path="url(#sky)">
+    <circle cx="256" cy="236" r="160" fill="url(#moon)"/>
+    <circle cx="318" cy="150" r="25" fill="#c4bca8"/><circle cx="196" cy="196" r="17" fill="#cfc7b3"/>
+  </g>
+  <rect x="58" y="254" width="396" height="196" rx="28" fill="url(#gold)"/>
+  <rect x="96" y="296" width="76" height="56" rx="11" fill="#2a1d05"/>
+  <path d="M96 324H172M121 296V352M147 296V352" stroke="#d9a93c" stroke-width="5"/>
+  <path d="M96 400H292" stroke="#2a1d05" stroke-width="20" stroke-linecap="round"/>
+</svg>
